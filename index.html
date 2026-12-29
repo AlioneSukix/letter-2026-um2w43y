@@ -487,7 +487,7 @@
 
   <audio
     id="letter-bgm"
-    src="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/5f/0b/ed5f0b87-a3d8-8e24-8019-f5c4cf3eafcb/mzaf_10706859781439569235.plus.aac.p.m4a"
+    src="letter-bgm.mp3"
     loop
     preload="auto"
     playsinline
@@ -496,9 +496,9 @@
     class="bgm-toggle"
     id="bgm-toggle"
     type="button"
-    aria-label="播放背景音乐《Bleeding Love》"
+    aria-label="播放背景音乐《Bleeding Love（伴奏）》"
     aria-pressed="false"
-    title="播放《Bleeding Love》"
+    title="播放《Bleeding Love（伴奏）》"
   >
     <svg class="music-icon" viewBox="0 0 24 24" aria-hidden="true">
       <path d="M9 18V5l12-2v13"></path>
@@ -521,9 +521,9 @@
 
       if ("mediaSession" in navigator && "MediaMetadata" in window) {
         navigator.mediaSession.metadata = new MediaMetadata({
-          title: "Bleeding Love",
-          artist: "Leona Lewis",
-          album: "Spirit (Deluxe Edition)"
+          title: "Bleeding Love（伴奏）",
+          artist: "三妹",
+          album: "Bleeding Love"
         });
       }
 
@@ -533,14 +533,14 @@
         toggle.setAttribute("aria-pressed", state === "playing" ? "true" : "false");
 
         if (state === "playing") {
-          toggle.setAttribute("aria-label", "暂停背景音乐《Bleeding Love》");
-          toggle.title = "暂停《Bleeding Love》";
+          toggle.setAttribute("aria-label", "暂停背景音乐《Bleeding Love（伴奏）》");
+          toggle.title = "暂停《Bleeding Love（伴奏）》";
         } else if (state === "paused") {
-          toggle.setAttribute("aria-label", "继续播放背景音乐《Bleeding Love》");
-          toggle.title = "继续播放《Bleeding Love》";
+          toggle.setAttribute("aria-label", "继续播放背景音乐《Bleeding Love（伴奏）》");
+          toggle.title = "继续播放《Bleeding Love（伴奏）》";
         } else if (state === "prompt") {
-          toggle.setAttribute("aria-label", "播放背景音乐《Bleeding Love》");
-          toggle.title = "播放《Bleeding Love》";
+          toggle.setAttribute("aria-label", "播放背景音乐《Bleeding Love（伴奏）》");
+          toggle.title = "播放《Bleeding Love（伴奏）》";
         } else if (state === "unavailable") {
           toggle.setAttribute("aria-label", "背景音乐暂不可用");
           toggle.disabled = true;
