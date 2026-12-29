@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#e7ece7">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="一封写给小曹的信">
+  <title>小曹，新一年祝你快乐</title>
+  <style>
+    :root {
+      --mist: #e7ece7;
+      --mist-deep: #d7e1da;
+      --paper: #fffdf8;
+      --ink: #26312c;
+      --ink-soft: #51605a;
+      --sage: #6d8277;
+      --line: #d8ded8;
+      --seal: #9c4337;
+      --seal-soft: #f2e3dd;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      background: var(--mist);
+      color: var(--ink);
+      font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", "SimSun", serif;
+      text-rendering: optimizeLegibility;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      min-width: 280px;
+      min-height: 100vh;
+      margin: 0;
+      padding: 44px 18px 56px;
+      background:
+        linear-gradient(135deg, rgba(255, 255, 255, 0.42), transparent 42%),
+        var(--mist);
+    }
+
+    body::before {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      content: "";
+      pointer-events: none;
+      opacity: 0.28;
+      background-image:
+        linear-gradient(rgba(76, 97, 87, 0.08) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(76, 97, 87, 0.08) 1px, transparent 1px);
+      background-size: 36px 36px;
+      mask-image: linear-gradient(to bottom, black, transparent 62%);
+      -webkit-mask-image: linear-gradient(to bottom, black, transparent 62%);
+    }
+
+    ::selection {
+      color: var(--paper);
+      background: var(--seal);
+    }
+
+    .scene {
+      width: 100%;
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    .letter {
+      position: relative;
+      overflow: hidden;
+      width: 100%;
+      padding: clamp(30px, 6vw, 68px) clamp(24px, 7vw, 72px) clamp(34px, 6vw, 64px);
+      background: var(--paper);
+      border: 1px solid rgba(73, 94, 84, 0.16);
+      border-top: 4px solid var(--seal);
+      border-radius: 7px;
+      box-shadow:
+        0 1px 0 rgba(255, 255, 255, 0.85) inset,
+        0 24px 60px rgba(45, 62, 54, 0.13),
+        0 3px 10px rgba(45, 62, 54, 0.06);
+    }
+
+    .letter::after {
+      position: absolute;
+      right: -40px;
+      bottom: -52px;
+      width: 150px;
+      height: 150px;
+      content: "";
+      pointer-events: none;
+      border: 1px solid rgba(109, 130, 119, 0.13);
+      border-radius: 50%;
+    }
+
+    .letter-head {
+      position: relative;
+      padding-right: 46px;
+      padding-bottom: 26px;
+      margin-bottom: 30px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .kicker {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      margin-bottom: 13px;
+      color: var(--sage);
+      font-family: "Noto Sans SC", "Source Han Sans SC", "Microsoft YaHei", sans-serif;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+    }
+
+    .kicker-dot {
+      width: 4px;
+      height: 4px;
+      background: var(--seal);
+      border-radius: 50%;
+    }
+
+    h1 {
+      max-width: 13em;
+      margin: 0;
+      color: var(--ink);
+      font-family: "Kaiti SC", "STKaiti", "KaiTi", "Noto Serif SC", serif;
+      font-size: clamp(28px, 5.2vw, 40px);
+      font-weight: 700;
+      line-height: 1.38;
+      letter-spacing: 0.02em;
+    }
+
+    h1 span {
+      display: block;
+    }
+
+    .seal {
+      position: absolute;
+      top: 26px;
+      right: 0;
+      display: grid;
+      width: 38px;
+      height: 46px;
+      color: var(--seal);
+      font-family: "Kaiti SC", "STKaiti", "KaiTi", serif;
+      font-size: 22px;
+      font-weight: 700;
+      line-height: 1;
+      place-items: center;
+      border: 2px solid currentColor;
+      border-radius: 3px;
+      transform: rotate(2deg);
+    }
+
+    .seal::before {
+      position: absolute;
+      inset: 3px;
+      content: "";
+      border: 1px solid currentColor;
+      border-radius: 1px;
+      opacity: 0.62;
+    }
+
+    .body-copy {
+      position: relative;
+      z-index: 1;
+    }
+
+    .body-copy p {
+      margin: 0 0 1.22em;
+      color: var(--ink);
+      font-size: clamp(16.5px, 2.25vw, 18px);
+      line-height: 1.96;
+      text-align: justify;
+      text-justify: inter-character;
+      overflow-wrap: anywhere;
+    }
+
+    .body-copy p:last-child {
+      margin-bottom: 0;
+    }
+
+    .dropcap {
+      float: left;
+      margin: 0.1em 0.14em 0 0;
+      color: var(--seal);
+      font-family: "Kaiti SC", "STKaiti", "KaiTi", "Noto Serif SC", serif;
+      font-size: 2.7em;
+      font-weight: 700;
+      line-height: 0.9;
+    }
+
+    .soft {
+      color: var(--ink-soft);
+    }
+
+    .accent {
+      color: var(--seal);
+      font-weight: 600;
+    }
+
+    .final-wish {
+      padding: 18px 20px;
+      margin: 1.8em 0 1.6em !important;
+      color: var(--ink) !important;
+      background: #f4f7f3;
+      border-left: 3px solid var(--sage);
+      font-size: 1.04em !important;
+    }
+
+    .signoff {
+      margin-top: 2.1em !important;
+      color: var(--ink-soft) !important;
+      text-align: right !important;
+      line-height: 1.9 !important;
+    }
+
+    .signature {
+      display: inline-block;
+      min-width: 11em;
+      color: var(--ink);
+      font-family: "Kaiti SC", "STKaiti", "KaiTi", "Noto Serif SC", serif;
+      font-size: 1.16em;
+      font-weight: 700;
+      text-align: right;
+    }
+
+    .signature-date {
+      display: block;
+      margin-top: 2px;
+      color: var(--sage);
+      font-family: "Noto Sans SC", "Source Han Sans SC", "Microsoft YaHei", sans-serif;
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      text-align: right;
+    }
+
+    @media (max-width: 520px) {
+      body {
+        padding: 14px 12px 28px;
+      }
+
+      .letter {
+        padding-right: 22px;
+        padding-left: 22px;
+        border-radius: 5px;
+        box-shadow: 0 14px 36px rgba(45, 62, 54, 0.12);
+      }
+
+      .letter-head {
+        padding-right: 38px;
+        padding-bottom: 22px;
+        margin-bottom: 24px;
+      }
+
+      .seal {
+        top: 22px;
+        width: 32px;
+        height: 39px;
+        font-size: 18px;
+      }
+
+      .body-copy p {
+        line-height: 1.9;
+        text-align: left;
+      }
+
+      .final-wish {
+        padding: 15px 16px;
+      }
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .letter {
+        animation: settle 520ms ease-out both;
+      }
+
+      @keyframes settle {
+        from {
+          opacity: 0;
+          transform: translateY(10px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+    }
+
+    @media print {
+      @page {
+        size: A4;
+        margin: 17mm 18mm;
+      }
+
+      html,
+      body {
+        background: #fff;
+      }
+
+      body {
+        padding: 0;
+      }
+
+      body::before {
+        display: none;
+      }
+
+      .scene {
+        max-width: none;
+      }
+
+      .letter {
+        padding: 0;
+        border: 0;
+        border-top: 2px solid var(--seal);
+        box-shadow: none;
+      }
+
+      .letter::after {
+        display: none;
+      }
+
+      .body-copy p {
+        font-size: 10.5pt;
+        line-height: 1.85;
+      }
+
+      .letter-head {
+        padding-top: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="scene">
+    <article class="letter" aria-labelledby="letter-title">
+      <header class="letter-head">
+        <div class="kicker" aria-label="信件信息">
+          <span>一封信</span>
+          <span class="kicker-dot" aria-hidden="true"></span>
+          <span>2026 · 年末</span>
+        </div>
+        <h1 id="letter-title"><span>小曹</span><span>新一年祝你快乐</span></h1>
+        <div class="seal" aria-hidden="true">安</div>
+      </header>
+
+      <div class="body-copy">
+        <p><span class="dropcap">这</span>里面有是我鸡鸣寺请来的一个项链和手链 听网上说是过香火的 去店里问店员也是这么说的项链是药师系列项链 也是鸡鸣寺主供的药师佛塔 也不知道你喜不喜欢 送这个主要我最希望你健健康康 平平安安的 好好爱自己 另外对于手链有点令我遗憾的是288那款的这个我早就在网上看中的 结果去那边早卖完了 店员看了也没货 无奈只能选这个红玛瑙少一点的这款 至于其他红色的手链我看来看去还是没这个好看 最后还是选了这个 希望能如它寓意所说 “吉祥不断 福运长长”</p>
+
+        <p>我猜你看到这肯定很想问：“王细语 你为什么对我这么好？”哈哈哈哈哈猜对了是不是？（脑子里自动播放你那个语音…笑晕）</p>
+
+        <p>其实真要说为什么可能我从你身上看到了以前的我….. 会因为所谓的朋友流泪难过伤心 甚至因此开始怀疑自己 总是在意别人怎么看自己的…不断陷入无意义的内耗甚至偶尔还是会想起为此伤心 我太懂这个感受了 在此我想对你说 都过去了 人不可能每一步都正确，你不用回头看，也不要批判那个时候的自己，所走之路，所遇之人，所留之遗憾，都是应该的，都是你必须要经历的。无论你今天遇到谁，他都是你生命当中该出现的那个人，绝非偶然。无论他带给你是伤害，还是感动，还是帮助，他一定能够教会你一些东西。无论发生什么事，那都是唯一会发生的事，确定会发生的事，不管事情开始于哪一个时刻，都是对的时刻。过往皆是因，当下皆是果. 本质人生就是一场经历 哈哈哈</p>
+
+        <p>当然实习结束后或者说大学毕业后 我们肯定也如初高中毕业的同学朋友一样 见面机会少很多…以后想见面可能真都得提前预约（笑晕哈哈）毕竟那个时候我估摸着还在被学长学姐严肃督学408….（牢实接受拷打hh内心安慰自己熬过去就好了哈哈哈哈） 你呢也会遇到新的人结交到新的朋友 还有自己的要去做的事 也会经历很多 可能之后大概率我们也会不怎么常联系了 哈哈哈不过问题也不大这个时代有微信和qq 你之后遇到什么烦心事欢迎到我这来吐槽哈哈哈哈哈笑.jpg</p>
+
+        <p>理智以及边界感来说我不应该干涉你的人生选择的 但是我还是不忍看到你继续学护理…我记得你当时说你想就业 然后家庭还有个弟弟 什么巴拉巴拉的 其实我依稀记得我当时回复你的是：你应该自私点… 我认为你说这句话的时候根本没考虑你自己 你想过你学这个开心吗你实习开心吗 你没有考虑过自己 你家里人也没过问过你是否开心是否在实习受委屈 他们只觉得一个女孩子以后能有个安稳工作然后嫁人安稳过日子就好了….</p>
+
+        <p>哎可叹可悲….我不禁想问这句恶心的话和谋杀有什么区别！女性不该被困在婚姻的牢笼 她们可以去谋求自己的事业去大胆做自己想做的！我无法想象把自己的后辈子交给一个陌生的人…为他洗衣做饭生育生子….然后指望他来爱自己…真的一生都被绑定了 …不排除有幸福的婚姻但是谁敢赌？另外我想说你如果连自己都无法爱护好自己 不知道自己想要什么那真的很容易会稀里糊涂地听从别人那所谓的“为你好”</p>
+
+        <p>你一定要有自己的自主性..不管后面遇到什么事 以及遇到什么人甚至说远点你谈男朋友 见相亲对象后面结婚什么巴拉巴拉的 记住一定要优先照顾自己的感受！一定是这个优先 ！父母方面你不要因为传统的“孝”字而被困在里面 ….希望你能懂我意思.</p>
+
+        <p>去成为你自己 遵循自己内心的意愿 不要被短视频那种所谓的潮流一时兴起去做那些可能看似符合大众而违背自己真实内心需要的事 女性真的太需要冲出牢笼了 自强自爱….</p>
+
+        <p>护理这行不适合你 我知道你现在还在犹豫你想快点就业找工作 但是我还是想说面对未知的 恐惧是很正常的 失败也是正常的 但如果因为畏惧你就尝试都不尝试了吗 经历几个挫折就不站起来继续战斗吗？我想你会和我说你不知道该去选什么方向 其实这些都不是什么问题 大不了你就先从背英语单词开始 然后边学英语过程边看看你稍微感兴趣的考研的专业方向慢慢找呗 这么多肯定有你想要的 不管哪一个说真的都比护理好…..你要相信自己你能做到 你没信心你可以去网上看看护理大跨的人大有人在….真的可以搜搜看鼓舞一下自己 万事开头难 你只要去做了剩下的都是经历 有什么好纠结的 我一直会在呢hh你期间遇到什么困难随时可以和我说 （咨询费一次9元可🔪）你要知道我也和你并肩作战以及还有很多人像我们一样 另外自己多去搜集一些考研信息以及你想考专业的信息 抖音 小红书 哔哩哔哩 问ai  以及花钱咨询相关专业学长学姐都可以 你自己一定要先试试自己去搜集</p>
+
+        <p>相信自己 对自己包容一点 耐心一点</p>
+
+        <p class="soft">曹姝瑜，原谅我这次的多管闲事 自以为是地给你的建议（我实在不忍看到你像我曾经那样迷茫 无助 不自信 内耗 胆怯 痛苦….）去成长去经历去体会勇敢点超速鱼！很多事情必须亲临方可知</p>
+
+        <p>说了那么多屁话 你追求事业和求取财富也好 渴望爱情也罢 我最希望的还是你能<span class="accent">健健康康 平平安安</span> 自己照顾好自己 去多经历一些 去成长    去感悟</p>
+
+        <p class="final-wish">幸会 幸识  新的一年祝你平安喜乐</p>
+
+        <p class="signoff">
+          <span class="signature">王细语</span>
+          <span class="signature-date">2026 12.29 1:29</span>
+        </p>
+      </div>
+    </article>
+  </main>
+</body>
+</html>
