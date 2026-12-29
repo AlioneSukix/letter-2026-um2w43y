@@ -487,7 +487,7 @@
 
   <audio
     id="letter-bgm"
-    src="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/ed/e1/dcede1dc-0410-c476-2a11-b60804bd6b28/mzaf_5344477275900567157.plus.aac.p.m4a"
+    src="letter-bgm.mp3"
     loop
     preload="auto"
     playsinline
@@ -496,9 +496,9 @@
     class="bgm-toggle"
     id="bgm-toggle"
     type="button"
-    aria-label="播放背景音乐《最佳损友》"
+    aria-label="播放背景音乐《愿你平安》"
     aria-pressed="false"
-    title="播放《最佳损友》"
+    title="播放《愿你平安》"
   >
     <svg class="music-icon" viewBox="0 0 24 24" aria-hidden="true">
       <path d="M9 18V5l12-2v13"></path>
@@ -514,18 +514,16 @@
     (() => {
       const audio = document.getElementById("letter-bgm");
       const toggle = document.getElementById("bgm-toggle");
-      const musicIcon = toggle.querySelector(".music-icon");
-      const pauseIcon = toggle.querySelector(".pause-icon");
       let userPaused = false;
       let audioUnavailable = false;
 
-      audio.volume = 0.55;
+      audio.volume = 0.72;
 
       if ("mediaSession" in navigator && "MediaMetadata" in window) {
         navigator.mediaSession.metadata = new MediaMetadata({
-          title: "最佳损友",
-          artist: "陈奕迅",
-          album: "Life Continues"
+          title: "愿你平安",
+          artist: "原创信笺配乐",
+          album: "给小曹的一封信"
         });
       }
 
@@ -535,14 +533,14 @@
         toggle.setAttribute("aria-pressed", state === "playing" ? "true" : "false");
 
         if (state === "playing") {
-          toggle.setAttribute("aria-label", "暂停背景音乐《最佳损友》");
-          toggle.title = "暂停《最佳损友》";
+          toggle.setAttribute("aria-label", "暂停背景音乐《愿你平安》");
+          toggle.title = "暂停《愿你平安》";
         } else if (state === "paused") {
-          toggle.setAttribute("aria-label", "继续播放背景音乐《最佳损友》");
-          toggle.title = "继续播放《最佳损友》";
+          toggle.setAttribute("aria-label", "继续播放背景音乐《愿你平安》");
+          toggle.title = "继续播放《愿你平安》";
         } else if (state === "prompt") {
-          toggle.setAttribute("aria-label", "播放背景音乐《最佳损友》");
-          toggle.title = "播放《最佳损友》";
+          toggle.setAttribute("aria-label", "播放背景音乐《愿你平安》");
+          toggle.title = "播放《愿你平安》";
         } else if (state === "unavailable") {
           toggle.setAttribute("aria-label", "背景音乐暂不可用");
           toggle.disabled = true;
